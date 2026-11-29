@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups & archives
+*.zip
+*.bak
+_backup/

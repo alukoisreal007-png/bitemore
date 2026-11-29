@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Full Menu &amp; Prices — Bitemore Ojoo Express Counter, Oyo Rd Ibadan</title>
+<meta name="description" content="Every dish at the Bitemore Ojoo express counter with prices: rice packs, fried chicken, meat pies, pastries and drinks. Packed hot and waiting before your bus leaves." />
+<meta name="theme-color" content="#0B0E14" />
+<meta name="freeable-design-standard" content="impeccable-v1">
+<meta name="sleeksite-template" content="warm-craft">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        base: '#0B0E14', card: '#141923', line: '#252C3A',
+        brand: '#FF6D00', wa: '#22C55E', ink: '#F8FAFC', muted: '#9AA6B8'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        body: ['"Work Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+};
+</script>
+<style>
+  :root { color-scheme: dark; }
+  html, body { background: #0B0E14; }
+  body { font-family: "Work Sans", system-ui, sans-serif; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: Fraunces, Georgia, serif; font-optical-sizing: auto; }
+  ::selection { background: #FF6D00; color: #0B0E14; }
+  :focus-visible { outline: 2px solid #FF6D00; outline-offset: 3px; border-radius: 8px; }
+  [hidden] { display: none !important; }
+  .card-edge { box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -24px rgba(0,0,0,.9); }
+  .leader { flex: 1 1 auto; align-self: flex-end; margin: 0 .55rem .42rem; border-bottom: 1px dotted rgba(154,166,184,.38); }
+  .chip { border: 1px solid #252C3A; background: #141923; color: #9AA6B8; }
+  .chip:hover { border-color: rgba(255,109,0,.5); color: #F8FAFC; }
+  .chip[aria-pressed="true"] { background: #FF6D00; border-color: #FF6D00; color: #100A03; font-weight: 600; }
+  .dish:hover { background: #171E2A; }
+  .rise { animation: rise .65s cubic-bezier(.16,1,.3,1) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .navlink { border: 1px solid transparent; }
+  .navlink[aria-current="page"] { background: #141923; border-color: #252C3A; color: #F8FAFC; font-weight: 600; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+
+  /* Smooth Scroll & Anchor Offsets */
+  html { scroll-behavior: smooth; }
+  [id] { scroll-margin-top: 5.5rem; }
+
+</style>
+</head>
+<body class="font-body antialiased">
+
+<!-- ───────── NAV ───────── -->
+<header class="sticky top-0 z-40 border-b border-line/70 bg-base/95 backdrop-blur-md">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="flex h-16 items-center gap-3">
+      <a href="index.html" class="font-display text-base tracking-tight text-ink sm:text-lg">BITEMORE <span class="text-brand">OJOO</span></a>
+      <span class="hidden items-center gap-1 rounded-full border border-line bg-card px-3 py-1 text-[11px] text-muted md:inline-flex">📍 Oyo Rd Interchange</span>
+      
+      <nav class="ml-auto hidden items-center gap-1 md:flex" aria-label="Primary Desktop">
+        <a href="index.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Express Order</a>
+        <a href="menu.html" aria-current="page" class="rounded-lg bg-card border border-line px-3 py-2 text-sm font-medium text-ink">Menu &amp; Prices</a>
+        <a href="location.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Find Counter</a>
+        <a href="contact.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Contact &amp; Bulk</a>
+      </nav>
+
+      <a href="index.html#menu"
+         class="ml-auto inline-flex items-center gap-2 rounded-xl bg-brand px-3.5 py-2 text-[13px] font-semibold text-[#100A03] transition hover:bg-[#FF8124] active:scale-[.98] md:ml-2">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>Order Pickup</span>
+      </a>
+    </div>
+    <nav aria-label="Primary Mobile" class="-mx-4 flex items-center gap-1 overflow-x-auto border-t border-line/60 px-4 py-2 md:hidden" style="scrollbar-width: none;">
+      <a href="index.html" class="navlink shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Express Order</a>
+      <a href="menu.html" aria-current="page" class="navlink shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] font-semibold text-ink">Menu &amp; Prices</a>
+      <a href="location.html" class="navlink shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Find Counter</a>
+      <a href="contact.html" class="navlink shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Contact &amp; Bulk</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ───────── MASTHEAD ───────── -->
+<section class="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:pt-14">
+  <div class="grid items-end gap-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-12">
+    <div class="rise">
+      <p class="text-[11px] font-semibold uppercase tracking-[.22em] text-[#FFB27A]">Counter price list · Ojoo Hub, Ibadan</p>
+      <h1 class="mt-4 font-display text-[2.2rem] leading-[1.04] tracking-[-.015em] text-ink sm:text-5xl lg:text-[3.4rem]">Full Menu &amp; Prices</h1>
+      <p class="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
+        Everything we cook on Oyo Rd, written down with nothing hidden. Read the list, send your order on WhatsApp,
+        and your bag is sealed, tagged and sitting on the express shelf before you reach the Interchange.
+      </p>
+      <p class="mt-4 text-[12.5px] text-muted">Prices include the takeaway pack · Cash at the counter or transfer before pickup · Updated November 2026</p>
+    </div>
+
+    <aside class="relative w-full rounded-2xl border border-line bg-card p-5 card-edge">
+      <p class="inline-flex items-center gap-1.5 rounded-full border border-brand/40 bg-brand/10 px-3 py-1 text-[11px] font-medium uppercase tracking-[.14em] text-[#FFB27A]">
+        <span class="inline-block h-1.5 w-1.5 rounded-full bg-brand"></span>
+        Express Shelf · Bay 3
+      </p>
+      <p class="mt-4 text-[10px] uppercase tracking-[.18em] text-muted">Counter open daily</p>
+      <p class="font-display text-2xl text-ink">7:00 — 22:00</p>
+      <ul class="mt-4 space-y-2 border-t border-line pt-4 text-[13px] leading-relaxed text-muted">
+        <li>Hot-hold boxes closed at pack time, not before.</li>
+        <li>Your bag is held 25 minutes after your stated arrival.</li>
+        <li>Transfer at the counter takes one tap — no queue jump needed.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ───────── FILTER BAR ───────── -->
+<section class="mx-auto max-w-6xl px-4">
+  <div class="rounded-2xl border border-line bg-card/70 p-3 card-edge sm:p-4">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+      <label for="dishSearch" class="sr-only">Search the menu</label>
+      <div class="relative sm:w-64">
+        <svg class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="dishSearch" type="search" placeholder="Search jollof, pie, chicken…" autocomplete="off"
+               class="w-full rounded-xl border border-line bg-base/70 py-2.5 pl-9 pr-3 text-[13px] text-ink placeholder:text-muted/70 transition focus:border-brand focus:outline-none" />
+      </div>
+      <div role="group" aria-label="Filter menu by category" class="flex flex-wrap gap-2 overflow-x-auto">
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="all" aria-pressed="true">Everything</button>
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="combos" aria-pressed="false">Combos</button>
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="rice" aria-pressed="false">Rice</button>
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="chicken" aria-pressed="false">Chicken &amp; protein</button>
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="pastry" aria-pressed="false">Pastries</button>
+        <button type="button" class="chip rounded-full px-3.5 py-2 text-[12.5px] transition" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+    </div>
+    <p id="resultCount" class="mt-2.5 text-[11.5px] text-muted" aria-live="polite">19 dishes on the list</p>
+  </div>
+</section>
+
+<!-- ───────── MENU ───────── -->
+<div class="mx-auto max-w-6xl px-4 pb-4">
+
+  <section data-group class="mt-9" aria-labelledby="combos-h">
+    <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-line pb-2">
+      <h2 id="combos-h" class="font-display text-xl text-ink sm:text-2xl">Combos</h2>
+      <p class="text-[11px] uppercase tracking-[.16em] text-muted">One bag, one hand, straight to the bus</p>
+    </div>
+    <div class="divide-y divide-line/60">
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="combos">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Traveler Rice and Chicken Combo</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦3,500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Jollof rice, one fried chicken cut, fried plantain and a chilled sachet water.</p>
+          <p class="mt-1.5 text-[10.5px] font-semibold uppercase tracking-[.16em] text-[#FFB27A]">Most ordered before the 6am buses</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="combos">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Road-Trip Pastry and Drink Pack</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦2,200</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Two meat pies, one sausage roll and a chilled PET drink of your choice.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="combos">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Family Travel Tray</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦12,000</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Large jollof tray, four chicken cuts, moin-moin, plantain and four drinks.</p>
+          <p class="mt-1.5 text-[10.5px] font-semibold uppercase tracking-[.16em] text-[#E8B83E]">Feeds 4 — 5 · call ahead 30 mins</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section data-group class="mt-9" aria-labelledby="rice-h">
+    <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-line pb-2">
+      <h2 id="rice-h" class="font-display text-xl text-ink sm:text-2xl">Rice plates</h2>
+      <p class="text-[11px] uppercase tracking-[.16em] text-muted">Packed in sealed hot-hold boxes</p>
+    </div>
+    <div class="divide-y divide-line/60">
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="rice">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Jollof Rice Pack</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦1,200</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Smoky party jollof cooked over firewood, packed hot and sealed.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="rice">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Fried Rice Pack</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦1,300</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Curry-spiced long grain with liver, sweetcorn and green beans.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="rice">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Jollof Rice and Plantain</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦1,500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">The jollof pack with a full side of sweet fried plantain.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="rice">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Ofada Rice and Ayamase</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦3,000</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Local ofada rice, green pepper ayamase, one boiled egg and honey beans.</p>
+          <p class="mt-1.5 text-[10.5px] font-semibold uppercase tracking-[.16em] text-[#FFB27A]">Cooked in small batches from 11:00</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section data-group class="mt-9" aria-labelledby="chicken-h">
+    <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-line pb-2">
+      <h2 id="chicken-h" class="font-display text-xl text-ink sm:text-2xl">Chicken &amp; protein</h2>
+      <p class="text-[11px] uppercase tracking-[.16em] text-muted">Add to any rice pack</p>
+    </div>
+    <div class="divide-y divide-line/60">
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="chicken">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Fried Chicken Cut</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦2,500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">One large cut, marinated overnight, crisp skin, wrapped in foil.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="chicken">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Peppered Gizzard</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦2,000</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Gizzard sautéed in pepper sauce and onions, sealed in a foil pack.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="chicken">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Suya Beef Kebab</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦1,500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">One charred stick, yaji-spiced, with sliced onion and tomato.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="chicken">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Moin-Moin Wrap</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦600</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Steamed bean pudding with egg and fish, one generous wrap.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section data-group class="mt-9" aria-labelledby="pastry-h">
+    <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-line pb-2">
+      <h2 id="pastry-h" class="font-display text-xl text-ink sm:text-2xl">Pastries &amp; small chops</h2>
+      <p class="text-[11px] uppercase tracking-[.16em] text-muted">Fried fresh at 6:30 and 15:00</p>
+    </div>
+    <div class="divide-y divide-line/60">
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="pastry">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Meat Pie</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦700</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Flaky crust, minced beef, potato and carrot filling.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="pastry">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Sausage Roll</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Buttery pastry around seasoned sausage — best eaten warm.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="pastry">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Puff-Puff (5 pieces)</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦500</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Golden, airy and lightly sweet — packed in a paper cone.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="pastry">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Chin Chin Pack</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦600</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Small pack of crunchy nutmeg chin chin for the road.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section data-group class="mt-9" aria-labelledby="drinks-h">
+    <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-line pb-2">
+      <h2 id="drinks-h" class="font-display text-xl text-ink sm:text-2xl">Drinks</h2>
+      <p class="text-[11px] uppercase tracking-[.16em] text-muted">Chilled from the cold room</p>
+    </div>
+    <div class="divide-y divide-line/60">
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="drinks">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Sachet Water</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦200</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Cold sachet water, included free in the traveler combo.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="drinks">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">PET Soft Drink (50cl)</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦400</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">Coke, Fanta, Sprite or Pepsi — tell us which on WhatsApp.</p>
+        </div>
+      </article>
+
+      <article class="dish flex items-start gap-4 px-1 py-4 transition sm:px-2" data-cat="drinks">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-baseline">
+            <h3 class="text-[15px] font-medium text-ink sm:text-base">Chapman Cup</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <p class="shrink-0 text-[15px] font-semibold tabular-nums text-ink">₦1,200</p>
+          </div>
+          <p class="mt-1 text-[12.5px] leading-relaxed text-muted">House chapman with cucumber and orange, sealed cup with straw.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <p id="emptyMessage" hidden class="my-12 rounded-2xl border border-line bg-card px-5 py-10 text-center text-sm text-muted">
+    Nothing on the list matches that. <button type="button" id="resetFilters" class="font-semibold text-brand underline underline-offset-4 transition hover:text-[#FF8124]">Show the whole menu</button>
+  </p>
+</div>
+
+<!-- ───────── BULK ───────── -->
+<section class="mx-auto mt-6 max-w-6xl px-4 pb-16">
+  <div class="grid gap-6 rounded-[22px] border border-line bg-card p-6 card-edge sm:p-8 lg:grid-cols-[1.3fr_.7fr] lg:items-center">
+    <div>
+      <h2 class="font-display text-[1.45rem] leading-tight text-ink sm:text-2xl">Feeding a busload, a team or a naming ceremony?</h2>
+      <p class="mt-3 max-w-xl text-sm leading-relaxed text-muted">
+        Bulk trays are priced per head and need 24 hours' notice. We pack in foil trays with lids so nothing spills
+        between Ojoo and your destination.
+      </p>
+    </div>
+    <div class="flex flex-wrap gap-3 lg:justify-end">
+      <a href="contact.html" class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-sm font-semibold text-[#100A03] transition hover:bg-[#FF8124] active:scale-[.985]">
+        Request a bulk quote
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="index.html#menu"
+         class="inline-flex items-center gap-2 rounded-xl border border-line px-5 py-3.5 text-sm font-medium text-ink transition hover:border-brand/60 hover:text-[#FFB27A]">
+        Order Express Pickup
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="border-t border-line/80 bg-base">
+  <div class="mx-auto max-w-6xl px-4 py-8">
+    <div class="flex flex-wrap items-start justify-between gap-6">
+      <div>
+        <p class="font-display text-base text-ink">BITEMORE <span class="text-brand">OJOO</span></p>
+        <p class="mt-2 max-w-xs text-[13px] leading-relaxed text-muted">Ojoo Hub, Oyo Rd, beside the Interchange, Ibadan. Express counter open 7:00 — 22:00 daily.</p>
+      </div>
+      <nav aria-label="Site" class="flex flex-col gap-2 text-[13px]">
+        <a href="index.html" class="text-muted transition hover:text-ink">Express Order &amp; Pickup</a>
+        <a href="menu.html" aria-current="page" class="font-medium text-ink">Full Menu &amp; Prices</a>
+        <a href="location.html" class="text-muted transition hover:text-ink">Find the Counter</a>
+        <a href="contact.html" class="text-muted transition hover:text-ink">Contact &amp; Bulk Orders</a>
+      </nav>
+      <a href="https://wa.me/2348144501645" target="_blank" rel="noopener" class="text-[13px] text-wa transition hover:underline">Manager · +234 814 450 1645</a>
+    </div>
+    <p class="mt-6 border-t border-line/70 pt-5 text-[11px] text-muted">© 2026 Bitemore Fast Food, Ojoo Hub. Prices may change without notice — the counter price list is final.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var chips   = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var rows    = Array.prototype.slice.call(document.querySelectorAll('.dish'));
+  var groups  = Array.prototype.slice.call(document.querySelectorAll('[data-group]'));
+  var search  = document.getElementById('dishSearch');
+  var countEl = document.getElementById('resultCount');
+  var emptyEl = document.getElementById('emptyMessage');
+  var resetBtn = document.getElementById('resetFilters');
+  var active  = 'all';
+
+  function apply() {
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+
+    rows.forEach(function (row) {
+      var okCat = active === 'all' || row.dataset.cat === active;
+      var okText = !q || (row.textContent || '').toLowerCase().indexOf(q) !== -1;
+      var ok = okCat && okText;
+      row.hidden = !ok;
+      if (ok) { shown += 1; }
+    });
+
+    groups.forEach(function (group) {
+      group.hidden = group.querySelectorAll('.dish:not([hidden])').length === 0;
+    });
+
+    countEl.textContent = shown === rows.length
+      ? rows.length + ' dishes on the list'
+      : 'Showing ' + shown + ' of ' + rows.length + ' dishes';
+    emptyEl.hidden = shown !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      active = chip.dataset.filter;
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
+      apply();
+    });
+  });
+
+  var timer = null;
+  search.addEventListener('input', function () {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(apply, 90);
+  });
+
+  resetBtn.addEventListener('click', function () {
+    active = 'all';
+    search.value = '';
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.filter === 'all')); });
+    apply();
+    chips[0].focus();
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>

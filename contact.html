@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Contact &amp; Bulk Orders — Bitemore Ojoo | Oyo Rd, Ibadan</title>
+<meta name="description" content="Talk to the Bitemore Ojoo bulk desk. Trays, packs and event catering on Oyo Rd, Ibadan — one manager, one phone, named bag tags and a confirmed pickup window." />
+<meta name="theme-color" content="#0B0E14" />
+<meta name="freeable-design-standard" content="impeccable-v1">
+<meta name="sleeksite-template" content="warm-craft">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        base: '#0B0E14', card: '#141923', line: '#252C3A',
+        brand: '#FF6D00', wa: '#22C55E', ink: '#F8FAFC', muted: '#9AA6B8', honey: '#E8B83E'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        body: ['"Work Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+};
+</script>
+<style>
+  :root { color-scheme: dark; }
+  html, body { background: #0B0E14; }
+  body { font-family: "Work Sans", system-ui, sans-serif; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: Fraunces, Georgia, serif; font-optical-sizing: auto; }
+  ::selection { background: #FF6D00; color: #0B0E14; }
+  :focus-visible { outline: 2px solid #FF6D00; outline-offset: 3px; border-radius: 8px; }
+  .card-edge { box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -24px rgba(0,0,0,.9); }
+  .drift { animation: drift 24s ease-in-out infinite alternate; }
+  @keyframes drift {
+    from { transform: scale(1.03) translate3d(0,0,0); }
+    to   { transform: scale(1.11) translate3d(-1.4%, -1.4%, 0); }
+  }
+  .rise { animation: rise .7s cubic-bezier(.16,1,.3,1) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .field {
+    width: 100%; border-radius: 12px; border: 1px solid #252C3A;
+    background: rgba(11,14,20,.72); padding: .85rem 1rem; font-size: 15px; color: #F8FAFC;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .field::placeholder { color: #8A93A3; }
+  .field:hover { border-color: #33405280; }
+  .field:focus { border-color: #FF6D00; background: #0B0E14; outline: none; }
+  .field[aria-invalid="true"] { border-color: #FF8A5B; }
+  textarea.field { resize: vertical; min-height: 6.5rem; }
+  select.field { appearance: none; padding-right: 2.75rem; }
+  .field-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9AA6B8; }
+  .err { margin-top: .45rem; font-size: 12px; font-weight: 500; color: #FF8A5B; }
+  summary::-webkit-details-marker { display: none; }
+  summary { list-style: none; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .handbill { transform: none; }
+  }
+
+  /* Smooth Scroll & Anchor Offsets */
+  html { scroll-behavior: smooth; }
+  [id] { scroll-margin-top: 5.5rem; }
+
+</style>
+</head>
+<body class="font-body antialiased">
+
+<!-- ───────── NAV ───────── -->
+<header class="sticky top-0 z-40 border-b border-line/70 bg-base/95 backdrop-blur-md">
+  <div class="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
+    <a href="index.html" class="font-display text-base tracking-tight text-ink sm:text-lg">BITEMORE <span class="text-brand">OJOO</span></a>
+    <span class="hidden items-center gap-1 rounded-full border border-line bg-card px-3 py-1 text-[11px] text-muted md:inline-flex">📍 Oyo Rd Interchange</span>
+
+    <div class="ml-auto flex items-center gap-2">
+      <nav aria-label="Primary Desktop" class="hidden items-center gap-1 md:flex">
+        <a href="index.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Express Order</a>
+        <a href="menu.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Menu &amp; Prices</a>
+        <a href="location.html" class="rounded-lg px-3 py-2 text-sm text-muted transition hover:text-ink">Find Counter</a>
+        <a href="contact.html" aria-current="page" class="rounded-lg bg-card border border-line px-3 py-2 text-sm font-medium text-ink">Contact &amp; Bulk</a>
+      </nav>
+      <a href="https://wa.me/2348144501645?text=Hi%20Bitemore%20Ojoo%2C%20I%20want%20to%20place%20a%20bulk%20order."
+         target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 rounded-xl bg-brand px-3.5 py-2 text-[13px] font-semibold text-[#100A03] transition hover:bg-[#FF8124] active:scale-[.98]">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        <span class="hidden sm:inline">Bulk desk</span><span class="sm:hidden">WhatsApp</span>
+      </a>
+    </div>
+  </div>
+  
+  <!-- Mobile Scrollable Pill Navigation -->
+  <nav aria-label="Mobile Navigation" class="-mx-4 flex items-center gap-1 overflow-x-auto border-t border-line/60 px-4 py-2 md:hidden" style="scrollbar-width: none;">
+    <a href="index.html" class="shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Express Order</a>
+    <a href="menu.html" class="shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Menu &amp; Prices</a>
+    <a href="location.html" class="shrink-0 rounded-lg px-3 py-1.5 text-[12.5px] text-muted transition hover:text-ink">Find Counter</a>
+    <a href="contact.html" aria-current="page" class="shrink-0 rounded-lg bg-card border border-line px-3 py-1.5 text-[12.5px] font-semibold text-ink">Contact &amp; Bulk</a>
+  </nav>
+</header>
+
+<main>
+<!-- ───────── HERO ───────── -->
+<section class="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-14 pt-10 lg:grid-cols-[1.05fr_.95fr] lg:gap-14 lg:pb-20 lg:pt-16">
+  <div class="rise">
+    <p class="inline-flex items-center gap-2 rounded-full border border-brand/40 bg-brand/10 px-3 py-1.5 text-[11px] font-medium uppercase tracking-[.14em] text-[#FFB27A]">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-brand"></span>
+      Bulk &amp; Catering Desk
+    </p>
+    <h1 class="mt-5 font-display text-[2.1rem] leading-[1.06] tracking-[-.015em] text-ink sm:text-5xl lg:text-[3.4rem]">
+      Feeding a busload by 9am? Start with one message.
+    </h1>
+    <p class="mt-5 max-w-lg text-[15px] leading-relaxed text-muted sm:text-base">
+      Church trips, staff lunches, wedding convoys, park agents. Tell us the headcount and the hour you roll past Ojoo — we reply with a price, a pickup window and a name on every bag.
+    </p>
+
+    <dl class="mt-8 divide-y divide-line/80 border-y border-line/80">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 py-3.5">
+        <dt class="text-[11px] font-semibold uppercase tracking-[.18em] text-muted">Manager WhatsApp</dt>
+        <dd><a href="https://wa.me/2348144501645?text=Hi%20Bitemore%20Ojoo%2C%20I%20want%20to%20place%20a%20bulk%20order." target="_blank" rel="noopener" class="text-[14px] font-medium text-wa underline-offset-4 transition hover:underline">+234 814 450 1645</a></dd>
+      </div>
+      <div class="flex flex-wrap items-baseline justify-between gap-2 py-3.5">
+        <dt class="text-[11px] font-semibold uppercase tracking-[.18em] text-muted">Counter</dt>
+        <dd class="text-[14px] text-ink">Ojoo Hub, Oyo Rd, beside the Interchange, Ibadan</dd>
+      </div>
+      <div class="flex flex-wrap items-baseline justify-between gap-2 py-3.5">
+        <dt class="text-[11px] font-semibold uppercase tracking-[.18em] text-muted">Desk hours</dt>
+        <dd class="text-[14px] text-ink">7:00 — 22:00 daily · replies in the order they arrive</dd>
+      </div>
+    </dl>
+
+    <div class="mt-8 flex flex-wrap items-center gap-3">
+      <a href="#enquiry" class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-sm font-semibold text-[#100A03] transition hover:bg-[#FF8124] active:scale-[.985]">
+        Send a bulk brief
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="menu.html" class="inline-flex items-center gap-2 rounded-xl border border-line px-5 py-3.5 text-sm font-medium text-ink transition hover:border-brand/60 hover:text-[#FFB27A]">See the full menu</a>
+    </div>
+  </div>
+
+  <!-- handbill -->
+  <div class="handbill mx-auto w-full max-w-md rounded-[24px] border border-line bg-card card-edge">
+    <div class="relative aspect-[16/10] overflow-hidden rounded-t-[23px] bg-[linear-gradient(150deg,#3A2109_0%,#141923_58%,#0B0E14_100%)]">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70"
+           alt="Warm trays of rice, chicken and pastries laid out for a group order at the Bitemore counter"
+           class="drift absolute inset-0 h-full w-full object-cover opacity-85" onerror="this.style.display='none'" />
+      <div class="absolute inset-0 bg-[linear-gradient(to_top,rgba(20,25,35,.95)_2%,rgba(20,25,35,.25)_55%,transparent_80%)]"></div>
+      <p class="absolute inset-x-5 bottom-3 font-display text-lg text-ink">One manager. One phone. No call centre.</p>
+    </div>
+    <div class="px-5 pb-5 pt-4">
+      <div class="flex items-center justify-between gap-3 rounded-xl border border-line bg-base/60 px-4 py-3">
+        <div>
+          <p class="text-[10px] uppercase tracking-[.18em] text-muted">Bulk minimum</p>
+          <p class="font-display text-xl text-ink">10 packs</p>
+        </div>
+        <span class="rounded-full border border-wa/45 bg-wa/10 px-3 py-1 text-[11px] font-medium text-wa">Open now</span>
+      </div>
+      <p class="mt-4 text-[13px] leading-relaxed text-muted">
+        Packs are sealed, tagged with each person's name where you need it, and stacked on the express shelf before your bus pulls in.
+      </p>
+      <a href="https://wa.me/2348144501645?text=Hi%20Bitemore%20Ojoo%2C%20I%20want%20to%20place%20a%20bulk%20order." target="_blank" rel="noopener"
+         class="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-wa px-4 py-3.5 text-[13px] font-semibold text-[#04210F] transition hover:bg-[#2BD96A] active:scale-[.99]">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        Message the manager
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── BULK BANDS ───────── -->
+<section id="bulk" class="mx-auto max-w-6xl px-4 pb-16">
+  <div class="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-10">
+    <div>
+      <h2 class="font-display text-[1.7rem] leading-tight text-ink sm:text-4xl">How bulk works</h2>
+      <p class="mt-2 max-w-md text-sm leading-relaxed text-muted">Three bands, one menu. The lead time is the only thing that changes.</p>
+    </div>
+    <p class="rounded-full border border-line bg-card px-3 py-1.5 text-[11px] text-muted">Naira · Transfer or cash at the counter</p>
+  </div>
+
+  <div class="mt-6 overflow-hidden rounded-2xl border border-line bg-card card-edge">
+    <div class="divide-y divide-line/80">
+      <div class="grid gap-2 px-5 py-5 transition hover:bg-[#171E2A] sm:grid-cols-[150px_1fr_auto] sm:items-center sm:gap-6 sm:px-6">
+        <p class="font-display text-xl text-ink">10 — 24 <span class="text-sm font-body text-muted">packs</span></p>
+        <p class="text-[13px] leading-relaxed text-muted">Straight off the express menu, sealed and bagged. We tag names if you send the list with your brief.</p>
+        <p class="text-[12px] font-medium uppercase tracking-[.14em] text-[#FFB27A] sm:text-right">2 hrs ahead</p>
+      </div>
+      <div class="grid gap-2 px-5 py-5 transition hover:bg-[#171E2A] sm:grid-cols-[150px_1fr_auto] sm:items-center sm:gap-6 sm:px-6">
+        <p class="font-display text-xl text-ink">25 — 99 <span class="text-sm font-body text-muted">packs</span></p>
+        <p class="text-[13px] leading-relaxed text-muted">Staggered pickup windows so your group is served in one go, with a reserved shelf and one person handing over bags.</p>
+        <p class="text-[12px] font-medium uppercase tracking-[.14em] text-[#FFB27A] sm:text-right">4 hrs ahead</p>
+      </div>
+      <div class="grid gap-2 border-l-2 border-l-brand px-5 py-5 transition hover:bg-[#171E2A] sm:grid-cols-[150px_1fr_auto] sm:items-center sm:gap-6 sm:px-6">
+        <p class="font-display text-xl text-ink">100+ <span class="text-sm font-body text-muted">or events</span></p>
+        <p class="text-[13px] leading-relaxed text-muted">Full trays, serving spoons, moin-moin and drinks. A staff member meets you at the bay or at your venue.</p>
+        <p class="text-[12px] font-medium uppercase tracking-[.14em] text-honey sm:text-right">24 hrs ahead</p>
+      </div>
+    </div>
+  </div>
+  <p class="mt-3 text-[12px] text-muted">Tight deadline? Send the message anyway — the counter often absorbs a same-day batch between 10:00 and 15:00.</p>
+</section>
+
+<!-- ───────── ENQUIRY ───────── -->
+<section id="enquiry" class="mx-auto max-w-6xl px-4 pb-20">
+  <div class="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-12">
+
+    <div class="rounded-[22px] border border-line bg-card p-5 card-edge sm:p-7">
+      <h2 class="font-display text-[1.5rem] leading-tight text-ink sm:text-2xl">Send your bulk brief</h2>
+      <p class="mt-2 max-w-md text-sm leading-relaxed text-muted">Fill this in and it becomes a written order ticket on the manager's WhatsApp. Nothing is charged here.</p>
+
+      <form id="bulkForm" class="mt-6 grid gap-5" novalidate>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label class="field-label" for="name">Your name</label>
+            <input class="field mt-2.5" id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Tunde Alabi" aria-describedby="name-err" />
+            <p class="err" id="name-err" data-err="name" hidden>Add the name we should ask for at the counter.</p>
+          </div>
+          <div>
+            <label class="field-label" for="phone">Phone / WhatsApp</label>
+            <input class="field mt-2.5" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0814 450 1645" aria-describedby="phone-err" />
+            <p class="err" id="phone-err" data-err="phone" hidden>Enter a number we can reach you on.</p>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label class="field-label" for="type">What is it for?</label>
+            <div class="relative mt-2.5">
+              <select class="field" id="type" name="type">
+                <option>Bulk packs for a trip</option>
+                <option>Staff / weekly lunch</option>
+                <option>Event or wedding catering</option>
+                <option>Park agent resupply</option>
+                <option>Something else</option>
+              </select>
+              <svg class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div>
+            <label class="field-label" for="headcount">How many people?</label>
+            <input class="field mt-2.5" id="headcount" name="headcount" type="number" inputmode="numeric" min="10" max="2000" step="1" placeholder="40" aria-describedby="headcount-err" />
+            <p class="err" id="headcount-err" data-err="headcount" hidden>Bulk starts at 10. For fewer, use the express menu.</p>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label class="field-label" for="date">Date needed</label>
+            <input class="field mt-2.5" id="date" name="date" type="date" aria-describedby="date-err" />
+            <p class="err" id="date-err" data-err="date" hidden>Pick the day you need the food.</p>
+          </div>
+          <div>
+            <label class="field-label" for="time">Pickup time</label>
+            <input class="field mt-2.5" id="time" name="time" type="time" aria-describedby="time-err" />
+            <p class="err" id="time-err" data-err="time" hidden>Give us the hour you pass Ojoo.</p>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="notes">Anything we should know?</label>
+          <textarea class="field mt-2.5" id="notes" name="notes" rows="4" placeholder="Two trays of jollof, 40 chicken cuts, no pepper on 10 packs. We are coming in a yellow Coaster bus."></textarea>
+          <p class="mt-2 text-[12px] text-muted">Names for bag tags, allergies, drinks, and how you are paying.</p>
+        </div>
+
+        <div class="flex flex-col gap-3 border-t border-line pt-5 sm:flex-row sm:items-center">
+          <button type="submit"
+            class="inline-flex items-center justify-center gap-2 rounded-xl bg-wa px-5 py-3.5 text-sm font-semibold text-[#04210F] transition hover:bg-[#2BD96A] active:scale-[.99]">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            Send brief on WhatsApp
+          </button>
+          <button type="button" id="copyBrief"
+            class="inline-flex items-center justify-center gap-2 rounded-xl border border-line px-5 py-3.5 text-sm font-medium text-ink transition hover:border-brand/60 hover:text-[#FFB27A] active:scale-[.99]">
+            Copy brief instead
+          </button>
+        </div>
+        <p id="formStatus" class="text-[12px] text-muted" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <aside class="grid gap-6 content-start">
+      <div class="rounded-[22px] border border-line bg-card p-5 card-edge sm:p-6">
+        <h2 class="font-display text-lg text-ink">Before you send</h2>
+        <ul class="mt-3 grid gap-2.5 text-[13px] leading-relaxed text-muted">
+          <li class="flex gap-2.5"><span class="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand"></span>Headcount, even if it is a range like “35 to 40”.</li>
+          <li class="flex gap-2.5"><span class="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand"></span>The hour you actually reach Ojoo, not the hour you leave home.</li>
+          <li class="flex gap-2.5"><span class="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand"></span>Any pack that must be plain, no pepper or no chicken.</li>
+        </ul>
+        <a href="https://wa.me/2348144501645" target="_blank" rel="noopener" class="mt-4 inline-block text-[13px] text-wa underline-offset-4 transition hover:underline">Manager · +234 814 450 1645</a>
+      </div>
+
+      <div class="rounded-[22px] border border-line bg-card p-5 card-edge sm:p-6">
+        <h2 class="font-display text-lg text-ink">Counter questions</h2>
+        <div class="mt-3">
+          <details class="group border-b border-line/80 py-3.5">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 text-[14px] font-medium text-ink">
+              Do you deliver to the motor park?
+              <svg class="shrink-0 text-muted transition group-open:rotate-45" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="mt-2 pr-5 text-[13px] leading-relaxed text-muted">Bags wait on the express shelf for 25 minutes after your stated arrival. For 100+ packs we can walk the order to your bay — say so in the brief.</p>
+          </details>
+          <details class="group border-b border-line/80 py-3.5">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 text-[14px] font-medium text-ink">
+              Can we pay on pickup?
+              <svg class="shrink-0 text-muted transition group-open:rotate-45" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="mt-2 pr-5 text-[13px] leading-relaxed text-muted">Orders above 25 packs are confirmed with a transfer to OPay / Moniepoint — Bitemore Ojoo Counter, 8144501645 — and the receipt sent on WhatsApp. Smaller batches can pay at the counter.</p>
+          </details>
+          <details class="group py-3.5">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 text-[14px] font-medium text-ink">
+              What about a standing weekly order?
+              <svg class="shrink-0 text-muted transition group-open:rotate-45" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="mt-2 pr-5 text-[13px] leading-relaxed text-muted">Offices and shops around the Interchange run fixed lunch drops Monday to Friday. Pick the same headcount and time, and the manager keeps the ticket on file.</p>
+          </details>
+        </div>
+        <a href="location.html" class="mt-2 inline-flex items-center gap-1.5 text-[13px] text-[#FFB27A] underline-offset-4 transition hover:underline">
+          Directions to the counter
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="border-t border-line/80 bg-base">
+  <div class="mx-auto max-w-6xl px-4 py-8">
+    <div class="flex flex-wrap items-start justify-between gap-6">
+      <div>
+        <p class="font-display text-base text-ink">BITEMORE <span class="text-brand">OJOO</span></p>
+        <p class="mt-2 max-w-xs text-[13px] leading-relaxed text-muted">Ojoo Hub, Oyo Rd, beside the Interchange, Ibadan. Express counter open 7:00 — 22:00 daily.</p>
+      </div>
+      <nav aria-label="Site" class="flex flex-col gap-2 text-[13px]">
+        <a href="index.html" class="text-muted transition hover:text-ink">Express Order &amp; Pickup</a>
+        <a href="menu.html" class="text-muted transition hover:text-ink">Full Menu &amp; Prices</a>
+        <a href="location.html" class="text-muted transition hover:text-ink">Find the Counter</a>
+        <a href="contact.html" aria-current="page" class="font-medium text-ink">Contact &amp; Bulk Orders</a>
+      </nav>
+      <a href="https://wa.me/2348144501645" target="_blank" rel="noopener" class="text-[13px] text-wa transition hover:underline">Manager · +234 814 450 1645</a>
+    </div>
+    <p class="mt-6 border-t border-line/70 pt-5 text-[11px] text-muted">© 2026 Bitemore Fast Food, Ojoo Hub. Pre-orders are held for 25 minutes after your stated arrival.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var WA = '2348144501645';
+
+  /* ── mobile nav ── */
+  var toggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+
+  if (toggle && mobileNav) {
+    toggle.addEventListener('click', function () {
+      var open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+      toggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+      mobileNav.classList.toggle('hidden', open);
+    });
+  }
+    toggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+    mobileNav.classList.toggle('hidden', open);
+  });
+
+  /* ── form ── */
+  var form = document.getElementById('bulkForm');
+  var status = document.getElementById('formStatus');
+  var copyBtn = document.getElementById('copyBrief');
+
+  var f = {
+    name: document.getElementById('name'),
+    phone: document.getElementById('phone'),
+    type: document.getElementById('type'),
+    headcount: document.getElementById('headcount'),
+    date: document.getElementById('date'),
+    time: document.getElementById('time'),
+    notes: document.getElementById('notes')
+  };
+
+  // no past dates
+  var today = new Date();
+  var iso = today.getFullYear() + '-' +
+    String(today.getMonth() + 1).padStart(2, '0') + '-' +
+    String(today.getDate()).padStart(2, '0');
+  f.date.min = iso;
+
+  function digits(v) { return String(v).replace(/\D/g, ''); }
+
+  function mark(key, bad) {
+    var field = f[key];
+    var err = document.querySelector('[data-err="' + key + '"]');
+    field.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    if (err) { err.hidden = !bad; }
+    return !bad;
+  }
+
+  function validate() {
+    var checks = [
+      ['name', f.name.value.trim().length >= 2],
+      ['phone', digits(f.phone.value).length >= 10],
+      ['headcount', Number(f.headcount.value) >= 10],
+      ['date', !!f.date.value],
+      ['time', !!f.time.value]
+    ];
+    var firstBad = null;
+    checks.forEach(function (c) {
+      var ok = mark(c[0], !c[1]);
+      if (!ok && !firstBad) { firstBad = f[c[0]]; }
+    });
+    if (firstBad) {
+      status.textContent = 'Check the highlighted fields, then send again.';
+      firstBad.focus();
+      firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return false;
+    }
+    status.textContent = '';
+    return true;
+  }
+
+  function prettyDate(v) {
+    if (!v) { return '—'; }
+    var parts = v.split('-');
+    var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    return d.toLocaleDateString('en-NG', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  function brief() {
+    var notes = f.notes.value.trim();
+    return [
+      '*BULK ORDER BRIEF — BITEMORE OJOO*',
+      'Oyo Rd Interchange, Ibadan',
+      '',
+      '*Name:* ' + f.name.value.trim(),
+      '*Phone:* ' + f.phone.value.trim(),
+      '*Reason:* ' + f.type.value,
+      '*Headcount:* ' + f.headcount.value,
+      '*Date:* ' + prettyDate(f.date.value),
+      '*Pickup time:* ' + (f.time.value || '—'),
+      '',
+      '*Notes:*',
+      notes || '—',
+      '',
+      'Please confirm availability, the total and my pickup window.',
+      'Payment: OPay / Moniepoint · Bitemore Ojoo Counter · 8144501645'
+    ].join('\n');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) { return; }
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(brief()), '_blank', 'noopener');
+    status.textContent = 'WhatsApp opened with your brief — press send there and the manager takes it from there.';
+  });
+
+  copyBtn.addEventListener('click', function () {
+    if (!validate()) { return; }
+    var text = brief();
+    var done = function () {
+      copyBtn.textContent = 'Brief copied';
+      status.textContent = 'Copied. Paste it into WhatsApp, email or a group chat.';
+      window.clearTimeout(copyBtn._t);
+      copyBtn._t = window.setTimeout(function () {
+        copyBtn.textContent = 'Copy brief instead';
+      }, 2200);
+    };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch (err) { status.textContent = 'Copy blocked — select the text and copy manually.'; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  // clear an error as soon as the field becomes valid
+  Object.keys(f).forEach(function (key) {
+    f[key].addEventListener('input', function () {
+      if (f[key].getAttribute('aria-invalid') === 'true') {
+        var ok = key === 'phone' ? digits(f.phone.value).length >= 10
+               : key === 'headcount' ? Number(f.headcount.value) >= 10
+               : key === 'name' ? f.name.value.trim().length >= 2
+               : !!f[key].value;
+        if (ok) { mark(key, false); }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
