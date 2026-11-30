@@ -18,6 +18,6 @@ Official website for Bitemore Express Highway Counter, Ojoo Interchange, Ibadan.
 4. The site is live!
 
 ### Option 2: Git Deployment
-1. Create a repository on GitHub (`alukoisreal007-png/bitemore-website`).
+1. Create a repository on GitHub (`alukoisreal007-png/bitemore`).
 2. Run `push_to_github.bat` or `git push -u origin main`.
 3. In Hostinger Git manager, link to your repository.
